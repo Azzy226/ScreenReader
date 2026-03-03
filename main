@@ -19,3 +19,22 @@
 # Basic settings: voice + speed
 
 # Basic highlight tracking 
+
+
+repo/
+  extension/
+    src/
+      content/        # selection + DOM extraction + highlighting
+      background/     # hotkeys + state + messaging
+      ui/             # React options/popup
+    manifest.json
+
+  tts-service/
+    src/              # python or rust service
+    README.md
+
+  docs/
+    architecture.md
+# now i have a working outline
+# 24-37 are a good start
+# 10 minutes of a flashing cursor will return with language model selection.
